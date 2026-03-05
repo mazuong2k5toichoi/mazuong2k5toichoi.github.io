@@ -3,250 +3,243 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Haiden. Portfolio</title>
-    <link rel="icon" type="image/x-icon" href="/images/haiden.png">
-    <link rel="stylesheet" href="styles/style.css">
+    <title>Haiden | Data Engineering & DataOps</title>
+    <link rel="icon" type="image/x-icon" href="images/haiden.png">
+    <link rel="stylesheet" href="styles/style-optimized.css">
     <script src="https://kit.fontawesome.com/4c67651da0.js" crossorigin="anonymous"></script>
 </head>
-<body>
-    <div id="header">
-        <img src="images/nigga.jpg" class="header-bg" alt="background">
+<body class="retro-future">
+    <canvas id="mouse-particle-canvas"></canvas>
+    <div class="gradient-orb orb-1"></div>
+    <div class="gradient-orb orb-2"></div>
+
+    <header id="home" class="section hero-section">
         <div class="container">
             <nav>
-                <div class="logo">
-                    <a href=""><h1><span class="r">H</span>aiden.</h1></a>
-                </div>
+                <a href="#home" class="logo"><span class="r">H</span>aiden.</a>
                 <ul id="sidemenu">
-                    <li><a href="#">Home</a></li>
+                    <li><a href="#home">Home</a></li>
                     <li><a href="#about">About</a></li>
-                    <li><a href="#profession">Professions</a></li>
-                    <li><a href="resume/CV_TranHaiDang.pdf" download="Haiden_Resume.pdf">📎Resume</a></li>
-                    <li><a href="#Projects">Projects</a></li>
-                    <li><a href="#contacts">Contacts</a></li>
+                    <li><a href="#roadmap">Roadmap</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#profession">Services</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contacts">Contact</a></li>
+                    <li><a href="resume/CV_TranHaiDang.pdf" download="Haiden_Resume.pdf">Resume</a></li>
                     <i class="fas fa-times" onclick="closemenu()"></i>
                 </ul>
                 <i class="fas fa-bars" onclick="openmenu()"></i>
             </nav>
-            <div class="headertext">
-                <p class="animate"> Data Engineer </p>
-                <h1>Hi, I'm <span id="name">Haiden</span><br> From HCMC,VietNam</h1>
-            </div>
-        </div>
-    </div>
-    <div id="about">
-        <div class="container">
-            <div class="row">
-                <div class="about-col-1">
-                    <img src="images/anh.jpg" alt="">
-                </div>
-                <div class="about-col-2">
-                    <h1 class="abouttitle">About Me</h1>
+
+            <div class="hero-grid">
+                <div class="hero-copy glass-card">
+                    <p class="eyebrow"> Data Engineering · DataOps</p>
+                    <h1>Passionate about data platforms that scale.</h1>
                     <p>
-                        Hey there, I'm Haiden. I specialize in Data Engineering and Ops, blending complex data flows with seamless automation.
-                        My focus lies in crafting resilient data ecosystems—optimizing everything from ingestion to deployment.
+                        I am Haiden, based in Ho Chi Minh City. I build resilient data pipelines, production-grade workflows,
+                        and analytics products that turn complex signals into confident decisions.
                     </p>
-                    <div class="tab-title">
-                        <p class="tab-link active-link" onclick="opentab('skills')">Skills</p>
-                        <p class="tab-link" onclick="opentab('experience')">Experience</p>
-                        <p class="tab-link" onclick="opentab('education')">Education</p>
+                    <div class="cta-group">
+                        <a href="#contacts" class="btn btn-primary">Start a Conversation</a>
+                        <a href="#experience" class="btn">View Experience</a>
+                        <a href="#projects" class="btn">View Projects</a>
                     </div>
-                    <div class="tab-content active-tab" id="skills">
-                        <ul class="experience-list">
-                            <li>
-                                <span class="role">Technical Skills</span>
-                                <ul class="job-description">
-                                    <li><strong>Languages:</strong> Python, C/C++, SQL, R.</li>
-                                    <li><strong>Databases:</strong> MySQL, PostgreSQL, SQL Server, MongoDB.</li>
-                                    <li><strong>Data Processing Tools:</strong> Spark, Pandas, dbt, Nifi, dlt.</li>
-                                    <li><strong>Visualizations:</strong> Power BI, Streamlit, Metabase.</li>
-                                    <li><strong>Orchestration:</strong> Dagster, Airflow, MLflow.</li>
-                                    <li><strong>Containerization and Version control:</strong> Docker, Git.</li>
-                                </ul>
-                            </li>
-                            <li>
-                                <span class="role">Certifications</span>
-                                <ul class="job-description">
-                                    <li>Google Data Analytics Professional Certificate - Issued by Coursera.</li>
-                                    <li>Astronomer Airflow 3 Fundamentals - Issued by Astronomer.</li>
-                                    <li>SQL (Advanced) - Issued by Hackerrank.</li>
-                                </ul>
-                            </li>
+
+                    <div class="quick-nav" aria-label="Quick section navigation">
+                        <a href="#roadmap">Roadmap</a>
+                        <a href="#experience">Experience</a>
+                        <a href="#projects">Projects</a>
+                        <a href="#contacts">Contact</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual glass-card">
+                    <img src="images/anh.jpg" alt="Portrait of Haiden">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="section">
+            <div class="container panel">
+                <h2 class="section-title">Built for reliability, tuned for velocity.</h2>
+                <p class="section-intro">
+                    I specialize in data engineering and operational excellence, blending robust architecture with practical delivery.
+                    My work spans ingestion, transformation, orchestration, and deployment with a clear focus on stability and measurable impact.
+                </p>
+
+                <div class="detail-grid">
+                    <article class="glass-card fade-in-item">
+                        <h3>Technical Skills</h3>
+                        <ul>
+                            <li><strong>Languages:</strong> Python, C/C++, SQL, R</li>
+                            <li><strong>Databases:</strong> MySQL, PostgreSQL, SQL Server, MongoDB</li>
+                            <li><strong>Data Tools:</strong> Spark, Pandas, dbt, Nifi, dlt</li>
+                            <li><strong>Visualization:</strong> Power BI, Streamlit, Metabase</li>
+                            <li><strong>Orchestration:</strong> Dagster, Airflow, MLflow</li>
+                            <li><strong>Delivery:</strong> Docker, Git</li>
                         </ul>
-                    </div>
-                    <div class="tab-content" id="experience">
-                        <ul class="experience-list">
-                            <li>
-                                <span class="role">Data Engineer Intern</span>
-                                <div class="company-info">VNTT - Ho Chi Minh City, Vietnam</div>
-                                <div class="date-info">Nov 2025 – Jan 2026</div>
-                                <ul class="job-description">
-                                    <li>Designed and implemented a scalable real-time data ingestion framework using Apache NiFi and N8N; processed IoT sensor data streams and reduced pipeline latency by 50%.</li>
-                                    <li>Performed data cleaning, transformation, and load to MongoDB, then published processed data to MQTT for real-time insights and scalability.</li>
-                                    <li>Developed and deployed real-time energy forecasting models (Prophet, LightGBM) via MLflow, achieving a 10% MAPE.</li>
-                                </ul>
-                            </li>
-                            <li>
-                                <span class="role">Analytics Engineer Intern</span>
-                                <div class="company-info">Global Insurance Company - Ho Chi Minh City, Vietnam</div>
-                                <div class="date-info">June 2025 - Sep 2025</div>
-                                <ul class="job-description">
-                                    <li>Designed and implemented robust daily reset pipelines for Claim Report using Fabric, resulting in a 30% reduction in pipeline runtime on Microsoft Fabric.</li>
-                                    <li>Rebuilt and optimized a dynamic Renew Report in Power BI, helping DA summarize the exposure, renewal rate and premium written in different territories.</li>
-                                    <li>Performed data cleaning, data modeling, transformation, and statistical analysis to support actuarial decision-making.</li>
-                                </ul>
-                            </li>
+                    </article>
+
+                    <article class="glass-card fade-in-item">
+                        <h3>Education & Certifications</h3>
+                        <ul>
+                            <li><strong>Bachelor of Computer Science</strong> · University of Technology (VNU), 2023–2027 · GPA 3.6/4.0</li>
+                            <li>Google Data Analytics Professional Certificate</li>
+                            <li>Astronomer Airflow 3 Fundamentals</li>
+                            <li>SQL (Advanced) · HackerRank</li>
                         </ul>
-                    </div>
-                    <div class="tab-content" id="education">
-                        <ul class="experience-list">
-                            <li>
-                                <span class="role">Bachelor of Computer Science</span>
-                                <div class="company-info">University of Technology (VNU) - Ho Chi Minh City, Vietnam</div>
-                                <div class="date-info">Aug 2023 - Nov 2027</div>
-                                <ul class="job-description">
-                                    <li>Cumulative GPA: 3.6 / 4.0</li>
-                                    <li>Honors: 4 consecutive OISP scholarship for outstanding academic achievement.</li>
-                                    <li>Language: English (IELTS 7.0), Vietnamese (Native).</li>
-                                </ul>
-                            </li>
-                        </ul>
-                    </div>
+                    </article>
                 </div>
             </div>
-        </div>
-    </div>
+        </section>
 
-    <!-- ----------------------------profession------------------ -->
-    <div id="profession">
-        <div class="container">
-            <h1 class="sub-title">My Professions</h1>
-            <div class="services-list">
-                <div>
-                    <i class="fa-solid fa-code"></i>
-                    <h2>Data Engineering</h2>
-                    <p>Building robust data pipelines, ETL processes, and scalable data architectures. I ensure data quality, availability, and accessibility for analytics and decision-making using tools like Spark, Kafka, and SQL.</p>
-                        <a href="#">Know More</a>
-                </div>
-                <div>
-                    <i class="fa-solid fa-gears"></i>
-                    <h2>DataOps</h2>
-                    <p>Implementing automated workflows, CI/CD for data, and orchestration using tools like Airflow and Docker. I specialize in creating resilient data ecosystems and optimizing from ingestion to deployment.</p>
-                        <a href="#">Know More</a>
-                </div>
-                <div>
-                    <i class="fa-solid fa-chart-line"></i>
-                    <h2>Analytics & ML</h2>
-                    <p>Transforming raw data into actionable insights through predictive modeling and interactive visualizations. I build machine learning models and dashboards using Python, Power BI, and stream processing.</p>
-                        <a href="#">Know More</a>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- -----------------------------Projects--------------------------------- -->
-    <div id="Projects">
-        <div class="container">
-            <h1 class="sub-title">My Projects</h1>
-            <div class="work-list">
-                <div class="work">
-                    <img src="images/premier_league.png" alt="">
-                    <div class="layer">
-                        <h3>Football ETL pipeline</h3>
-                        <p>Developed an end to end data pipeline for football analytics,containerized everything with Docker. Visualising on Streamlit</p>
-                            <a href="https://github.com/Haidendoo/Football-etl-pipeline.git"><i class="fa-solid fa-link"></i></a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/dwh.png" alt="">
-                    <div class="layer">
-                        <h3>Data Warehouse Analytics</h3>
-                        <p>Build a constellation schema for efficient data warehousing and analytics. Using dbt for data transformations, Power BI for visualizations and Gradient Boosting model for churn classifications</p>
-                            <a href="https://github.com/07Akashh/Responsive-PortFolioDesign.git"><i class="fa-solid fa-link"></i></a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/iot.png" alt="">
-                    <div class="layer">
-                        <h3>Video streaming Compression</h3>
-                        <p> Implemented a comparision of various video streaming compression techniques to optimize bandwidth usage and improve streaming quality. Utilized advanced algorithms for real-time compression and decompression. Especially for edge devices.</p>
-                            <a href="https://github.com/Haidendoo/Video-Streaming-Compression.git"><i class="fa-solid fa-link"></i></a>
-                    </div>
-                </div>
-            </div>
-            <a href="" class="btn">See More</a>
-        </div>
-    </div>
-<!-- -----------------------------contact--------------------------------------- -->
-<div id="contacts">
-    <div class="container">
-        <div class="row">
-            <div class="contact-left">
-                <h1 class="sub-title">Contact Me</h1>
-                <p><i class="fa-solid fa-paper-plane"></i>tranhaidang07102005@gmail.com</p>
-                <p><i class="fa-solid fa-phone"></i>+84 8994 87105</p>
-                <div class="social-accounts">
-                    <a href="https://www.linkedin.com/in/haidenn"><i class="fa-brands fa-linkedin"></i></a>
-                    <a href="https://github.com/Haidendoo"><i class="fa-brands fa-github"></i></a>
-                    <!-- <a href="https://www.instagram.com/aonecreationss/"><i class="fa-brands fa-instagram"></i></a> -->
-                </div>
-                <a href="resume/CV_TranHaiDang.pdf" download class="btn btn2">Download Resume</a>
-            </div>
-            <div class="contact-right">
-                <form name="submit-to-google-sheet">
-                    <input type="text" name="Name" id="" placeholder="Your Name" required>
-                    <input type="email" name="E-mail" id="" placeholder="Your E-mail" required>
-                    <textarea name="Message" id=""  rows="6" placeholder="Your Message"></textarea>
-                    <button type="submit" class="btn btn2">Submit</button>
-                </form>
-                <span id="msg"></span>
-            </div>
-        </div>
-    </div>
-    <div class="copyright">
-        <p> &copy; Copyright, All Rights Reserved | @Haiden</p>
-    </div>
-</div>
+        <section id="experience" class="section">
+            <div class="container panel">
+                <h2 class="section-title">Professional Experience</h2>
+                <p class="section-intro">Navigate key roles and measurable outcomes across my recent internships.</p>
+                <div class="experience-timeline">
+                    <article class="glass-card timeline-item fade-in-item">
+                        <div class="timeline-head">
+                            <h3>Data Engineer Intern · VNTT</h3>
+                            <span>Nov 2025 – Jan 2026</span>
+                        </div>
+                        <p>Designed a scalable real-time ingestion framework with <span class="keyword">Apache NiFi</span> and <span class="keyword">N8N</span> for IoT streams, cutting pipeline latency by <span class="metric">50%</span>.</p>
+                        <p>Built transformation and loading flows into <span class="keyword">MongoDB</span>, then published processed data to <span class="keyword">MQTT</span> for real-time insight delivery.</p>
+                        <p>Developed and deployed forecasting models (<span class="keyword">Prophet</span>, <span class="keyword">LightGBM</span>) through <span class="keyword">MLflow</span>, reaching <span class="metric">10% MAPE</span>.</p>
+                    </article>
 
+                    <article class="glass-card timeline-item fade-in-item">
+                        <div class="timeline-head">
+                            <h3>Analytics Engineer Intern · Global Insurance Company</h3>
+                            <span>Jun 2025 – Sep 2025</span>
+                        </div>
+                        <p>Redesigned daily Claim Report reset pipelines on <span class="keyword">Microsoft Fabric</span> and reduced runtime by <span class="metric">30%</span>.</p>
+                        <p>Rebuilt a dynamic renewal reporting layer in <span class="keyword">Power BI</span> to improve exposure, renewal-rate, and premium visibility across territories.</p>
+                        <p>Performed data cleaning, modeling, transformation, and statistical analysis to support actuarial decisions.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-    <script>
-        var tablinks=document.getElementsByClassName("tab-link");
-        var tabcontents=document.getElementsByClassName("tab-content");
-        function opentab(tabname){
-            for(tablink of tablinks){
-                tablink.classList.remove("active-link");
-            }
-            for(tabcontent of tabcontents){
-                tabcontent.classList.remove("active-tab");
-            }
-            event.currentTarget.classList.add("active-link");
-            document.getElementById(tabname).classList.add("active-tab");
-        }
-    </script>
-    <script>
-        var sidemenu=document.getElementById("sidemenu");
-        function openmenu(){
-            sidemenu.style.right="0";
-        }
-        function closemenu(){
-            sidemenu.style.right="-200px";
-        }
-    </script>
-    <script>
-        const scriptURL = 'paste-here-script-url'
-        const form = document.forms['submit-to-google-sheet']
-        const msg=document.getElementById("msg");
+        <section id="roadmap" class="section">
+            <div class="container panel">
+                <h2 class="section-title">Career Roadmap</h2>
+                <p class="section-intro">A clear path from hands-on engineering delivery to leading data platform strategy.</p>
+                <div class="roadmap-grid">
+                    <article class="glass-card roadmap-item fade-in-item">
+                        <span class="roadmap-phase">Phase 01 · Now</span>
+                        <h3>Data Platform Engineer (DE)</h3>
+                        <p>Build strong expertise as a data engineer focused on scalable data platform foundations and reliable delivery.</p>
+                    </article>
+                    <article class="glass-card roadmap-item fade-in-item">
+                        <span class="roadmap-phase">Phase 02 · Next</span>
+                        <h3>Senior Engineer · PM · PO</h3>
+                        <p>Grow into senior-level ownership while expanding into product planning and roadmap execution as PM/PO.</p>
+                    </article>
+                    <article class="glass-card roadmap-item fade-in-item">
+                        <span class="roadmap-phase">Phase 03 · Future</span>
+                        <h3>Team Lead · Solution Architect</h3>
+                        <p>Lead teams and architecture direction, translating business goals into end-to-end platform and solution strategy.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-        form.addEventListener('submit', e => {
-        e.preventDefault()
-        fetch(scriptURL, { method: 'POST', body: new FormData(form)})
-            .then(response => {
-                msg.innerHTML="Message Sent Successfully!"
-                setTimeout(function(){
-                    msg.innerHTML=""
-                },1000)
-                form.reset()
-            })
-            .catch(error => console.error('Error!', error.message))
-        })
-    </script>
+        <section id="profession" class="section">
+            <div class="container panel">
+                <h2 class="section-title">What I build</h2>
+                <div class="services-list">
+                    <article class="glass-card service-card fade-in-item">
+                        <i class="fa-solid fa-code"></i>
+                        <h3>Data Engineering</h3>
+                        <p>Scalable pipelines, robust ETL, and resilient architectures that keep data trustworthy and available.</p>
+                    </article>
+                    <article class="glass-card service-card fade-in-item">
+                        <i class="fa-solid fa-gears"></i>
+                        <h3>DataOps</h3>
+                        <p>Automated workflows, orchestration, and CI/CD for data systems that ship faster with fewer incidents.</p>
+                    </article>
+                    <article class="glass-card service-card fade-in-item">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <h3>Analytics & ML</h3>
+                        <p>Applied modeling and analytics that transform raw operational data into clear business outcomes.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container panel">
+                <h2 class="section-title"> Projects</h2>
+                <div class="work-list">
+                    <article class="work glass-card project-card active-project fade-in-item" id="project-football" data-project="football" tabindex="0" role="button" aria-label="Open Football ETL project details">
+                        <div class="project-cover project-cover-football" aria-hidden="true"></div>
+                        <div class="layer">
+                            <h3>Football ETL Pipeline</h3>
+                            <p>Click to view full project details.</p>
+                            <button type="button" class="project-trigger" data-project="football">View Description</button>
+                        </div>
+                    </article>
+                    <article class="work glass-card project-card fade-in-item" id="project-dwh" data-project="dwh" tabindex="0" role="button" aria-label="Open Data Warehouse Analytics project details">
+                        <div class="project-cover project-cover-database" aria-hidden="true"></div>
+                        <div class="layer">
+                            <h3>Data Warehouse Analytics</h3>
+                            <p>Click to view full project details.</p>
+                            <button type="button" class="project-trigger" data-project="dwh">View Description</button>
+                        </div>
+                    </article>
+                    <article class="work glass-card project-card fade-in-item" id="project-stream" data-project="stream" tabindex="0" role="button" aria-label="Open Video Streaming Compression project details">
+                        <div class="project-cover project-cover-video" aria-hidden="true"></div>
+                        <div class="layer">
+                            <h3>Video Streaming Compression</h3>
+                            <p>Click to view full project details.</p>
+                            <button type="button" class="project-trigger" data-project="stream">View Description</button>
+                        </div>
+                    </article>
+                </div>
+
+                <article class="glass-card project-detail" id="project-detail" aria-live="polite">
+                    <h3 id="project-detail-title">Football ETL Pipeline</h3>
+                    <p id="project-detail-description">Developed an end-to-end football analytics pipeline with Dockerized services for extraction, transformation, and dashboard delivery through Streamlit.</p>
+                    <p id="project-detail-stack" class="project-stack">Stack: Python, Docker, ETL, Streamlit</p>
+                    <a id="project-detail-link" href="https://github.com/Haidendoo/Football-etl-pipeline.git" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open Repository</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="contacts" class="section">
+            <div class="container panel contact-panel">
+                <div class="contact-left">
+                    <h2 class="section-title">Let’s build something resilient.</h2>
+                    <p><i class="fa-solid fa-paper-plane"></i> tranhaidang07102005@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i> +84 8994 87105</p>
+                    <div class="social-accounts">
+                        <a href="https://www.linkedin.com/in/haidenn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://github.com/Haidendoo" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                    <a href="resume/CV_TranHaiDang.pdf" download class="btn btn-primary">Download Resume</a>
+                </div>
+
+                <div class="contact-right glass-card">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="E-mail" placeholder="Your E-mail" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn-primary">Submit</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="copyright">
+        <p>&copy; Copyright, All Rights Reserved | @Haiden</p>
+    </footer>
+
+    <!-- Main Application Script -->
+    <script src="scripts/main.js"></script>
 </body>
 </html>
